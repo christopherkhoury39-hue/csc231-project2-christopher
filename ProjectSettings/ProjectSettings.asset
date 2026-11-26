@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 26
+  productGUID: 238df2c8434d4c2eabd6d0b6f420ad2e
+  AndroidProfiler: 0
+  defaultScreenOrientation: 4
+  targetDevice: 2
+  useOnDemandResources: 0
+  accelerometerFrequency: 60
+  companyName: CSC231 Student Studio
+  productName: Emberline - The Last Beacon
+  defaultCursor: {fileID: 0}
+  cursorHotspot: {x: 0, y: 0}
+  m_SplashScreenShow: 1
+  defaultScreenWidth: 1600
+  defaultScreenHeight: 900
+  defaultScreenWidthWeb: 1600
+  defaultScreenHeightWeb: 900
+  m_ActiveColorSpace: 0
+  m_StereoRenderingPath: 0
+  bundleVersion: 0.1.0
+  activeInputHandler: 2
+  scriptingBackend: 0
